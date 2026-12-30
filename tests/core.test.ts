@@ -21,7 +21,7 @@ test('navigation goes one action at a time', () => {
   assert.equal(stopPoint(s, 0), 4.7); assert.equal(stopPoint(s, 11), 14.98); assert.equal(stopPoint({ ...s, hold: 13 }, 11), 13);
 });
 test('zoom is always whole', () => {
-  assert.equal(wholeZoom(1920, 1080, 480, 270), 4); assert.equal(wholeZoom(1366, 768, 480, 270), 2); assert.equal(wholeZoom(200, 100, 480, 270), 1);
+  assert.equal(wholeZoom(1920, 1080, 480, 270), 4); assert.equal(wholeZoom(1366, 768, 480, 270), 3); assert.equal(wholeZoom(1280, 720, 480, 270), 2); assert.equal(wholeZoom(200, 100, 480, 270), 1);
 });
 test('scenes escape their text and cards define the actions', () => {
   const draw = () => undefined;
