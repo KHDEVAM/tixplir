@@ -17,12 +17,14 @@ Build self-playing pixel-art presentations and story games in TypeScript, with a
 Needs Node.js 22.18 or later.
 
 ```bash
-npm install https://github.com/KHDEVAM/tixplir/releases/download/v0.1.0/tixplir-0.1.0.tgz
+npm install --allow-remote=root https://github.com/KHDEVAM/tixplir/releases/download/v0.1.1/tixplir-0.1.1.tgz
 npx tixplir new my-game
 cd my-game
 npm install
 npm run dev
 ```
+
+`--allow-remote=root` is needed since npm 12, because Tixplir comes from GitHub and not from the npm registry.
 
 Then edit `src/main.ts`.
 

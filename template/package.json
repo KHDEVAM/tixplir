@@ -8,6 +8,6 @@
     "build": "tsc --noEmit && vite build",
     "start": "node server.js"
   },
-  "dependencies": { "tixplir": "0.1.0" },
+  "dependencies": { "tixplir": "0.1.1" },
   "devDependencies": { "typescript": "^7.1.2", "vite": "^8.4.5" }
 }

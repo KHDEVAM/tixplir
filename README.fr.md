@@ -17,12 +17,14 @@ Créez en TypeScript des présentations et des jeux narratifs en pixel art qui s
 Il faut Node.js 22.18 ou plus récent.
 
 ```bash
-npm install https://github.com/KHDEVAM/tixplir/releases/download/v0.1.0/tixplir-0.1.0.tgz
+npm install --allow-remote=root https://github.com/KHDEVAM/tixplir/releases/download/v0.1.1/tixplir-0.1.1.tgz
 npx tixplir new mon-jeu
 cd mon-jeu
 npm install
 npm run dev
 ```
+
+`--allow-remote=root` est nécessaire depuis npm 12, car Tixplir vient de GitHub et non du registre npm.
 
 Modifiez ensuite `src/main.ts`. Pour des boutons en français : `createPlayer({ labels: { previous: 'Précédent', next: 'Suivant' }, … })`. Les textes du quiz se changent aussi avec `labels`.
 
