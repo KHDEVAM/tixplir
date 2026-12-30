@@ -1,0 +1,32 @@
+{
+  "name": "tixplir",
+  "version": "0.1.0",
+  "description": "Build self-playing pixel-art presentations and story games, with a live quiz on phones.",
+  "license": "MIT",
+  "author": "KHDEVAM",
+  "type": "module",
+  "repository": { "type": "git", "url": "git+https://github.com/KHDEVAM/tixplir.git" },
+  "bugs": "https://github.com/KHDEVAM/tixplir/issues",
+  "homepage": "https://github.com/KHDEVAM/tixplir#readme",
+  "keywords": ["pixel-art", "presentation", "game", "canvas", "quiz", "storytelling", "education", "typescript"],
+  "engines": { "node": ">=22.18" },
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./pixels": { "types": "./dist/pixels.d.ts", "default": "./dist/pixels.js" },
+    "./server": { "types": "./dist/quiz/server.d.ts", "default": "./dist/quiz/server.js" },
+    "./style.css": "./dist/style.css"
+  },
+  "sideEffects": ["**/*.css"],
+  "bin": { "tixplir": "bin/tixplir.js" },
+  "files": ["dist", "bin", "template"],
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.test.json",
+    "build": "tsc && node -e \"fs.copyFileSync('src/style.css','dist/style.css')\"",
+    "test": "tsx --test tests/*.test.ts",
+    "e2e": "node scripts/e2e.mjs",
+    "prepack": "npm run build"
+  },
+  "dependencies": { "qrcode-generator": "^2.0.4", "ws": "^8.23.4" },
+  "devDependencies": { "@types/node": "^26.6.12", "@types/ws": "^8.18.2", "playwright": "^1.66.1", "tsx": "^4.23.16", "typescript": "^7.1.2" }
+}

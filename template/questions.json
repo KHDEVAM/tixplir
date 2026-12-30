@@ -1,0 +1,4 @@
+[
+  { "question": "How many pixels wide is this game?", "answer": "480", "others": ["320", "1080", "64"] },
+  { "question": "Which key pauses the show?", "answer": "Space", "others": ["Escape", "Tab", "Q"] }
+]
