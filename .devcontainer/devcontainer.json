@@ -1,1 +1,4 @@
-{ "image": "mcr.microsoft.com/devcontainers/typescript-node:24" }
+{
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:24",
+  "features": { "ghcr.io/devcontainers/features/sshd:1": { "version": "latest" } }
+}
